@@ -8,4 +8,4 @@ published with GitHub Pages:
 - Terms of Use: https://potatecg.github.io/potate-chess-coach/terms.html
 
 Potate Chess Coach is independent — not affiliated with, endorsed by, or
-sponsored by Chess.com or Lichess. Questions: basskat2020@gmail.com
+sponsored by Chess.com or Lichess. Questions: PotateCG@gmail.com
