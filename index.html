@@ -4,22 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="Potate Chess Coach by PotateCG: free chess training with no account, no ads, and no paywall. Privacy Policy and Terms of Use.">
+<meta name="description" content="Download Potate Chess Coach 1.3.0 free for Windows and Android: engine game review, openings, tactics, and a daily plan. No account, no ads, no paywall.">
+<link rel="canonical" href="https://potatecg.github.io/potate-chess-coach/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Potate Chess Coach — Download free for Windows &amp; Android (v1.3.0)">
+<meta property="og:description" content="Download Potate Chess Coach 1.3.0 free for Windows and Android: engine game review, openings, tactics, and a daily plan. No account, no ads, no paywall.">
+<meta property="og:url" content="https://potatecg.github.io/potate-chess-coach/">
+<meta property="og:image" content="https://potatecg.github.io/potate-chess-coach/feature-graphic.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png" type="image/png">
-<title>Potate Chess Coach — Privacy Policy &amp; Terms</title>
+<title>Potate Chess Coach — Download free for Windows &amp; Android (v1.3.0)</title>
 <style>
   :root {
     color-scheme: light dark;
-    --bg: #e8e2cd; --surface: #f9f5e8; --text: #1c241f; --dim: #4e594b;
-    --border: #cdc2a0; --accent: #17352c; --on-accent: #f0ead6; --brass: #8a641f;
+    --bg: #e8e2cd; --surface: #f9f5e8; --surface-2: #efe8d2; --text: #1c241f;
+    --dim: #4e594b; --border: #cdc2a0; --accent: #17352c; --on-accent: #f0ead6;
+    --brass: #8a641f;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #0d130f; --surface: #18211b; --text: #f0ead6; --dim: #a9b49e;
-      --border: #314136; --accent: #d2a24c; --on-accent: #1d1503; --brass: #d2a24c;
+      --bg: #0d130f; --surface: #18211b; --surface-2: #202b22; --text: #f0ead6;
+      --dim: #a9b49e; --border: #314136; --accent: #d2a24c; --on-accent: #1d1503;
+      --brass: #d2a24c;
     }
   }
   * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
   body {
     margin: 0; background: var(--bg); color: var(--text);
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
@@ -34,6 +45,7 @@
     header { background: linear-gradient(135deg, #143026, #0d2018 60%); }
   }
   .wrap { max-width: 760px; margin: 0 auto; }
+  .wrap-wide { max-width: 1040px; }
   .brand { display: flex; align-items: center; gap: 16px; }
   .brand img { width: 72px; height: 72px; border-radius: 18px; }
   .brand .name {
@@ -49,7 +61,7 @@
   }
   nav a[aria-current="page"] { background: #d2a24c; border-color: #d2a24c; color: #1d1503; }
   main { padding: 28px 20px 12px; }
-  article {
+  article, .panel {
     background: var(--surface); border: 1px solid var(--border);
     border-radius: 18px; padding: 28px 26px; margin-bottom: 24px;
   }
@@ -61,11 +73,19 @@
     font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
     font-size: 21px; margin: 28px 0 8px;
   }
+  .panel > h2:first-child, article > h2:first-child { margin-top: 0; }
+  h3 {
+    font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    font-size: 18px; margin: 20px 0 6px;
+  }
   .updated { color: var(--dim); font-size: 14px; margin: 0 0 18px; }
   p, li { font-size: 16px; }
   ul, ol { padding-left: 22px; }
   li { margin: 6px 0; }
   a { color: var(--brass); }
+  a:focus-visible, .btn:focus-visible {
+    outline: 3px solid var(--brass); outline-offset: 2px;
+  }
   code { font-size: 0.92em; }
   .feature { width: 100%; border-radius: 14px; display: block; margin: 4px 0 20px; }
   .cards { display: grid; gap: 14px; grid-template-columns: 1fr; margin: 18px 0 6px; }
@@ -81,11 +101,87 @@
   .card p { color: var(--dim); margin: 0; font-size: 15px; }
   footer { padding: 8px 20px 36px; color: var(--dim); font-size: 14px; }
   footer a { color: var(--brass); }
+
+  /* Download page */
+  .hero { display: grid; gap: 22px; }
+  @media (min-width: 820px) {
+    .hero { grid-template-columns: 1.05fr 1fr; align-items: center; }
+    .hero .feature { margin: 0; }
+  }
+  .hero h1 { font-size: 34px; }
+  .version-pill {
+    display: inline-block; background: var(--surface-2);
+    border: 1px solid var(--border); border-radius: 999px;
+    padding: 3px 14px; font-size: 14px; font-weight: 600; margin-bottom: 14px;
+  }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; padding: 11px 24px; border-radius: 999px;
+    background: var(--accent); color: var(--on-accent);
+    font-weight: 700; font-size: 16px; text-decoration: none;
+  }
+  .btn-secondary {
+    background: transparent; color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .downloads { display: grid; gap: 14px; grid-template-columns: 1fr; margin-top: 16px; }
+  @media (min-width: 820px) { .downloads { grid-template-columns: repeat(3, 1fr); } }
+  .download-card {
+    display: flex; flex-direction: column;
+    border: 1px solid var(--border); border-radius: 16px; padding: 20px;
+    background: var(--surface);
+  }
+  .download-card .badge {
+    align-self: flex-start; background: var(--surface-2);
+    border: 1px solid var(--border); border-radius: 999px;
+    padding: 2px 12px; font-size: 13px; font-weight: 600; margin-bottom: 10px;
+  }
+  .download-card h3 { margin: 0 0 4px; font-size: 20px; }
+  .download-card .file {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 12.5px; color: var(--dim); word-break: break-all; margin: 0 0 6px;
+  }
+  .download-card .size { color: var(--dim); font-size: 14px; margin: 0 0 10px; }
+  .download-card p { font-size: 15px; margin: 0 0 10px; }
+  .download-card .sha {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 11.5px; line-height: 1.55; color: var(--dim);
+    word-break: break-all; margin: 0 0 16px;
+  }
+  .download-card .sha strong {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+  }
+  .download-card .btn { margin-top: auto; width: 100%; }
+  .notice {
+    background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 14px; padding: 16px 18px; margin-top: 16px;
+  }
+  .notice p, .notice li { font-size: 15px; }
+  .notice > :first-child { margin-top: 0; }
+  .notice > :last-child { margin-bottom: 0; }
+  .verify code {
+    display: block; background: var(--surface-2); border: 1px solid var(--border);
+    border-radius: 10px; padding: 10px 14px; margin: 10px 0;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 13px; overflow-x: auto; white-space: nowrap;
+  }
+  .features { display: grid; gap: 4px 28px; grid-template-columns: 1fr; }
+  @media (min-width: 720px) { .features { grid-template-columns: 1fr 1fr; } }
+  .shots { display: grid; gap: 18px; grid-template-columns: 1fr; margin-top: 16px; }
+  @media (min-width: 720px) { .shots { grid-template-columns: 1fr 1fr; } }
+  .shots figure { margin: 0; }
+  .shots img {
+    width: 100%; height: auto; display: block;
+    border: 1px solid var(--border); border-radius: 14px;
+  }
+  .shots figcaption { color: var(--dim); font-size: 14px; margin-top: 8px; }
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap">
+  <div class="wrap wrap-wide">
     <div class="brand">
       <img src="icon.png" alt="Potate Chess Coach app icon: a crowned potato knight on felt green">
       <div>
@@ -94,26 +190,208 @@
       </div>
     </div>
     <nav aria-label="Site">
-      <a href="index.html" aria-current="page">About the app</a>
+      <a href="index.html" aria-current="page">Download</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Use</a>
     </nav>
   </div>
 </header>
 <main>
-  <div class="wrap">
-    <article>
-      <h1>Free chess training, with a coach who talks like a person</h1>
-      <p class="updated">By PotateCG · Android · no account · no ads · no paywall</p>
-      <img class="feature" src="feature-graphic.png" alt="Potate Chess Coach feature graphic: the crowned potato knight on felt green">
-      <p>Potate Chess Coach is a complete, free chess training app: lessons
-      from your very first moves, an opening library you build into your own
-      repertoire, tactics and endgame training, a daily plan, play against
-      built-in opponents and coach characters, and full engine review of your
-      own games — analyzed on your device by the bundled Stockfish engine,
-      offline. Every chess feature is free for everyone, forever.</p>
-      <p>Your profile, repertoire, progress, and imported games live on your
-      device. There is no account and no server that receives them.</p>
+  <div class="wrap wrap-wide">
+    <article class="hero">
+      <div>
+        <span class="version-pill">Version 1.3.0 · Windows &amp; Android · Free</span>
+        <h1>Free chess training, with a coach who talks like a person</h1>
+        <p>Potate Chess Coach helps you improve without a paywall on chess
+        features. Review your games with Stockfish on your own device, learn
+        openings and build your own repertoire, drill your mistakes, work
+        through basics, tactics, calculation, defense, and endgames, and
+        follow a daily training plan with coaches who explain what happened
+        in plain words.</p>
+        <p>No account, no ads, no paywall. Your profile, repertoire,
+        progress, and imported games live on your device.</p>
+        <div class="cta-row">
+          <a class="btn" href="#downloads">Download version 1.3.0</a>
+          <a class="btn btn-secondary" href="#screenshots">See screenshots</a>
+        </div>
+      </div>
+      <img class="feature" src="feature-graphic.png" alt="Potate Chess Coach feature graphic: the crowned potato knight on felt green" width="1024" height="500">
+    </article>
+
+    <section class="panel" id="downloads" aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading">Download Potate Chess Coach 1.3.0</h2>
+      <p>Three official files, hosted on the project's
+      <a href="https://github.com/PotateCG/potate-chess-coach/releases/tag/v1.3.0" rel="noreferrer">GitHub Release v1.3.0</a>.
+      Download only from this page or that release — if a file came from
+      anywhere else, delete it and get it here instead. Each card shows the
+      exact size and SHA-256 checksum so you can verify your file is the
+      real one.</p>
+      <div class="downloads">
+        <div class="download-card">
+          <span class="badge">Recommended on PC</span>
+          <h3>Windows Setup</h3>
+          <p class="file">Potate-Chess-Coach-1.3.0-Setup.exe</p>
+          <p class="size">Version 1.3.0 · 109.4 MiB (114,738,150 bytes)</p>
+          <p>Run the installer — it installs for your Windows user only (no admin prompt), adds Start-menu and desktop shortcuts, and opens .pgn files in the app.</p>
+          <p>To update, run the newer Setup over the old install. Your training is not touched; uninstalling also keeps the data folder, so a reinstall picks it back up.</p>
+          <p class="sha"><strong>SHA-256</strong> 2fbe9e8374fc10fad6d202706553245d1b4e698d835dc082da9733f0491f30d5</p>
+          <a class="btn" href="https://github.com/PotateCG/potate-chess-coach/releases/download/v1.3.0/Potate-Chess-Coach-1.3.0-Setup.exe"
+             aria-label="Download Windows Setup, version 1.3.0, 109.4 MiB">Download Windows Setup</a>
+        </div>
+        <div class="download-card">
+          <span class="badge">No install</span>
+          <h3>Windows Portable</h3>
+          <p class="file">Potate-Chess-Coach-1.3.0-Portable.exe</p>
+          <p class="size">Version 1.3.0 · 109.1 MiB (114,370,655 bytes)</p>
+          <p>Download it and run it from anywhere. It still keeps your training in your Windows user profile, so Portable and Setup share the same library.</p>
+          <p>To update, replace the Portable exe with the newer one; your data stays where it is.</p>
+          <p class="sha"><strong>SHA-256</strong> c6f2e4b097b7f2ea5e4bfe9ff069f8d7ae090bd9f113a0d3372b36ae1945e2de</p>
+          <a class="btn" href="https://github.com/PotateCG/potate-chess-coach/releases/download/v1.3.0/Potate-Chess-Coach-1.3.0-Portable.exe"
+             aria-label="Download Windows Portable, version 1.3.0, 109.1 MiB">Download Windows Portable</a>
+        </div>
+        <div class="download-card">
+          <span class="badge">Direct download — not on Play yet</span>
+          <h3>Android APK</h3>
+          <p class="file">potate-chess-coach-1.3.0-debug.apk</p>
+          <p class="size">Version 1.3.0 · 9.7 MiB (10,155,727 bytes)</p>
+          <p>The phone app (com.potatecg.chesscoach), direct from this page until the Play Store release. There is no iPhone version yet.</p>
+          <p>To update, install the newer APK over the old app and your on-device progress stays. Back up first if your progress matters to you (Profile → Settings → Your data &amp; updates).</p>
+          <p class="sha"><strong>SHA-256</strong> b6bf13c28f44c396798401e2c0096f9533c37aa5c736a250e96bdf8755d60b06</p>
+          <a class="btn" href="https://github.com/PotateCG/potate-chess-coach/releases/download/v1.3.0/potate-chess-coach-1.3.0-debug.apk"
+             aria-label="Download Android APK, version 1.3.0, 9.7 MiB">Download Android APK</a>
+        </div>
+      </div>
+
+      <div class="notice">
+        <h3>Windows may warn you — here's why, and what to click</h3>
+        <p>This first public build is <strong>unsigned</strong>, so Windows
+        SmartScreen may say <strong>“Windows protected your PC.”</strong>
+        That warning means Windows doesn't recognize the publisher yet, not
+        that the file was scanned and found harmful. If — and only if — you
+        downloaded the file from a link on this page or the GitHub Release
+        above:</p>
+        <ol>
+          <li>Choose <strong>More info</strong>.</li>
+          <li>Choose <strong>Run anyway</strong>.</li>
+        </ol>
+        <p>Don't turn SmartScreen off. If the warning names a different
+        file than the one you downloaded here, stop and re-download from
+        this page.</p>
+      </div>
+
+      <div class="notice">
+        <h3>Installing on Android</h3>
+        <p>Android may warn about installing from an <strong>unknown
+        source</strong>, because this APK comes from this page instead of
+        the Play Store (the Play release is still to come, and there is no
+        iPhone version yet).</p>
+        <ol>
+          <li>Download the APK above, then open the file from your
+          downloads.</li>
+          <li>If Android asks, allow installs from your browser or files
+          app <strong>for this install</strong> — you can turn that
+          permission back off afterwards.</li>
+          <li>Tap <strong>Install</strong>. To update later, install the
+          newer APK over the old app; your progress stays.</li>
+        </ol>
+      </div>
+
+      <div class="verify">
+        <h3>Verify your download (optional, recommended)</h3>
+        <p>On Windows, open PowerShell in your Downloads folder and run:</p>
+        <code>Get-FileHash .\Potate-Chess-Coach-1.3.0-Setup.exe -Algorithm SHA256</code>
+        <p>The hash it prints must match the SHA-256 on the card above,
+        character for character. The same check works for the Portable exe
+        and the APK — swap in that file's name. If a hash doesn't match,
+        don't run the file; download it again from this page.</p>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="included-heading">
+      <h2 id="included-heading">What's included</h2>
+      <ul class="features">
+        <li>Game review with on-device Stockfish analysis, move verdicts, key moments, and coach commentary</li>
+        <li>Import games by link, PGN, or saved Chess.com and Lichess username</li>
+        <li>Opening library with 132 lines across 32 families, personal repertoire, and a memory game for learning your lines</li>
+        <li>Basics, tactics, calculation, defense, puzzle ladder, Puzzle Storm, Puzzle Streak, and daily puzzle</li>
+        <li>Seven original coaches and four whole-app art styles</li>
+        <li>Coach bots and a repertoire bot to practice against</li>
+        <li>Daily plan, quests, XP, achievements, and streak protection</li>
+        <li>Partial French (Québec) interface toggle</li>
+        <li>Streamer mode for clean board capture</li>
+        <li>Backup export and restore so your progress can move between phone and PC</li>
+      </ul>
+      <p>Every chess feature is free for everyone, forever. Everything
+      cosmetic available today stays free too.</p>
+    </section>
+
+    <section class="panel" id="screenshots" aria-labelledby="screenshots-heading">
+      <h2 id="screenshots-heading">Screenshots</h2>
+      <div class="shots">
+        <figure>
+          <img src="screenshots/01-today-daily-plan.png" alt="Today screen: daily training plan with quests and level progress"
+               width="1920" height="1080" loading="lazy" decoding="async">
+          <figcaption>Your daily plan: quests, streak, and a coach who knows your level.</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/02-game-review.png" alt="Review screen: paste a Chess.com or Lichess link or a PGN to import and analyze"
+               width="1920" height="1080" loading="lazy" decoding="async">
+          <figcaption>Paste a game link or PGN for a full engine review, every move graded.</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/04-opening-lesson.png" alt="Opening lesson: board beside the move list and the idea behind the line"
+               width="1920" height="1080" loading="lazy" decoding="async">
+          <figcaption>Study a line move by move, then practice it from both sides.</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/05-practice-room.png" alt="Practice room: daily puzzle, puzzle storm and streak, rated ladder, and trainers"
+               width="1920" height="1080" loading="lazy" decoding="async">
+          <figcaption>Daily puzzle, rated ladder, calculation, and defense drills.</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/06-play-coach-bot.png" alt="Play screen: a game in progress against a coach character"
+               width="1920" height="1080" loading="lazy" decoding="async">
+          <figcaption>Play a coach character who talks through the game with you.</figcaption>
+        </figure>
+        <figure>
+          <img src="screenshots/08-art-styles-coaches.png" alt="Art style and coach picker: Painterly, Anime, Pixel, and Storybook portraits"
+               width="1920" height="1080" loading="lazy" decoding="async">
+          <figcaption>Four whole-app art styles: Painterly, Anime, Pixel, Storybook.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="limits-heading">
+      <h2 id="limits-heading">Honest limits</h2>
+      <p>Before you download, the things this first public build does
+      <em>not</em> do yet:</p>
+      <ul>
+        <li>This first public build is unsigned. Windows may show a SmartScreen warning (More info → Run anyway, only for files from this page), and Android may warn about installing from an unknown source.</li>
+        <li>There is no account sync yet. Use backup export and restore to move progress between devices.</li>
+        <li>There is no online play against other people yet. Play is against Stockfish, coach bots, and your repertoire bot.</li>
+        <li>Daily reminder notifications are included, but delivery has not been verified on every Windows and Android device. Treat reminders as a bonus, not a guarantee.</li>
+        <li>Coach voices use your device voice by default. The optional Kokoro voice pack is a separate large download, may take a few seconds to speak the first time, and has not been verified on every PC. If it fails, the app falls back to the device voice.</li>
+        <li>French (Québec) currently covers the main interface. Long lesson text and per-move coach commentary remain in English.</li>
+        <li>There is no iPhone version yet.</li>
+        <li>Updates are manual for now. Download the newer official build and install it over the old one. Back up first if your progress matters to you.</li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">Privacy, independence, and feedback</h2>
+      <p>No account required. Your training data stays on your device
+      unless you export it or use an online import. Analysis runs on your
+      device with Stockfish, and nothing is sent from inside the app
+      without you — feedback opens an email draft in your own email app
+      that you review before anything sends.</p>
+      <p>Potate Chess Coach is independent and is not affiliated with
+      Chess.com or Lichess. The app was built largely with AI assistance,
+      directed and tested by PotateCG; coach portraits are AI-generated,
+      and chess evaluations come from Stockfish, not a language model.
+      AI-assisted lessons and commentary can contain errors — if you spot
+      one, or anything else breaks, send feedback to
+      <a href="mailto:PotateCG@gmail.com?subject=Potate%20Chess%20Coach%201.3.0%20feedback">PotateCG@gmail.com</a>
+      or use Send feedback inside the app (Profile → Settings).</p>
       <div class="cards">
         <a class="card" href="privacy.html">
           <div class="card-title">Privacy Policy</div>
@@ -126,11 +404,11 @@
           road.</p>
         </a>
       </div>
-    </article>
+    </section>
   </div>
 </main>
 <footer>
-  <div class="wrap">
+  <div class="wrap wrap-wide">
     <p>Potate Chess Coach is made by PotateCG and is independent — not
     affiliated with, endorsed by, or sponsored by Chess.com or Lichess.
     Questions: <a href="mailto:PotateCG@gmail.com">PotateCG@gmail.com</a>.</p>
